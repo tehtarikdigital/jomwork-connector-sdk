@@ -1,0 +1,27 @@
+# Environment / secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Build artifacts
+__pycache__/
+*.pyc
+*.pyo
+dist/
+build/
+*.egg-info/
+.venv/
+venv/
+
+# Internal configs
+config/internal/
+*.local.yaml
+*.local.json
+workspace-config/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
